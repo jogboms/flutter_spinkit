@@ -2,6 +2,11 @@
 
 A collection of loading indicators animated with flutter. Heavily inspired by @tobiasahlin's SpinKit.
 
+## Unreleased
+
+- Migrated from `package:flutter/material.dart`, which Flutter 3.50 deprecates, to `package:material_ui`. Apps that use the package must be on `material_ui` too.
+- Requires Dart 3.13 and Flutter 3.47, the minimum `material_ui` 1.13.0 supports.
+
 ## 5.2.2
 
 - Fix `SpinKitWanderingCubes` not working as showcased
