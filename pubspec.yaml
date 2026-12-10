@@ -4,12 +4,14 @@ version: 5.2.2
 homepage: https://github.com/jogboms/flutter_spinkit
 
 environment:
-  sdk: '>=2.12.0 <4.0.0'
-  flutter: ">=2.0.0"
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
 
 dependencies:
   flutter:
     sdk: flutter
+
+  material_ui: ^1.13.0
 
 dev_dependencies:
   flutter_test:
